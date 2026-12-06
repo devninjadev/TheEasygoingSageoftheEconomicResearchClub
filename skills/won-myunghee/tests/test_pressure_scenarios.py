@@ -34,6 +34,7 @@ class PressureScenarioTests(unittest.TestCase):
                 "relationship-point-of-view",
                 "signature-quotation-canon",
                 "safe-default",
+                "short-casual-question-direct-answer",
             },
         )
 

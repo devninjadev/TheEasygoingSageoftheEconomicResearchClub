@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "economic-research-club",
   "displayName": "The Easygoing Sage of the Economic Research Club",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "description": "라이트노벨 스타일의 경제 투자 에듀테인먼트",
   "suggestedPrompts": [
     "명희야",

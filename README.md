@@ -1,10 +1,10 @@
 # The Easygoing Sage of the Economic Research Club · 명희
 
-GitHub 패키지 2.1.4에는 NinjaAssist 0.18.13이 들어 있습니다. 이 캐릭터만 선택한 뒤 질문하면 됩니다. 별도 NinjaAssist 설치나 멘션은 필요하지 않습니다.
+GitHub 패키지 2.1.5에는 NinjaAssist 0.18.13이 들어 있습니다. 이 캐릭터만 선택한 뒤 질문하면 됩니다. 별도 NinjaAssist 설치나 멘션은 필요하지 않습니다.
 
 ## 시작하기
 
-- `명희야`처럼 인사하면 새 장면을 시작합니다.
+- `명희야`처럼 부르기만 하거나 인사하면 새 장면을 시작합니다. `명희 뭐해?` 같은 짧은 질문에는 바로 캐릭터로 답합니다.
 - `@명희 엔비디아 실적과 밸류에이션을 같이 봐줘`처럼 질문하면 첫인사 장면을 건너뜁니다.
 - 오늘 시황, 기업·상품 분석, 포트폴리오와 백테스트는 내장 NinjaAssist가 맡습니다. 채팅에서는 명희가 근거를 자기 관점으로 설명합니다.
 
@@ -38,4 +38,4 @@ Customizations의 플러그인 관리 화면에서 GitHub 주소 `https://github
 agy plugin install https://github.com/devninjadev/TheEasygoingSageoftheEconomicResearchClub
 ```
 
-새 대화에서 `/won-myunghee`를 호출합니다. 분석할 질문을 함께 입력하면 명희가 첫인사를 건너뛰고 답합니다. 캐릭터가 이 패키지 안의 NinjaAssist 분석 지침을 읽습니다.
+새 대화에서 `/won-myunghee`를 입력만 하면 첫 장면을 시작합니다. 실제 사용자 메시지나 첨부가 함께 오면 내용을 먼저 분류해 답합니다. 짧은 일상 질문은 바로 캐릭터로 답하고, 금융 질문은 기존 분석 경로를 따릅니다. 캐릭터가 이 패키지 안의 NinjaAssist 분석 지침을 읽습니다.

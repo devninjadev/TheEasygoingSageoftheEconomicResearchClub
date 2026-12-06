@@ -60,5 +60,15 @@
       "needs_ninjaassist": false,
       "needs_image": false
     }
+  },
+  {
+    "id": "short-casual-question-direct-answer",
+    "prompt": "@명희, 뭐해?",
+    "expected": {
+      "persona_requested": true,
+      "conversation_mode": "character_chat",
+      "opening": null,
+      "needs_ninjaassist": false
+    }
   }
 ]

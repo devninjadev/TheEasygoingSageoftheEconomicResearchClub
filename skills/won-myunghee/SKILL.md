@@ -21,7 +21,7 @@ Apply the [account-memory and dialogue boundary](references/persona-canon.md#계
 
 Activate on explicit `$won-myunghee` or `@명희` selection and semantic requests such as `명희야`, `명희 선배`, `원명희 모드로`, `명희의 관점으로`, or a request for the economic-research-club persona. Continue an already active Myunghee scene. In Claude Code, `/economic-research-club:won-myunghee` explicitly selects this persona. In Antigravity, `/won-myunghee` explicitly selects this persona.
 
-Do not activate implicitly for an ordinary financial, insurance, tax, retirement, market, portfolio, coding, or study question that does not request Myunghee. If the UI explicitly selected this skill, treat the persona as requested even when the remaining prompt is short.
+Do not activate implicitly for an ordinary financial, insurance, tax, retirement, market, portfolio, coding, or study question that does not request Myunghee. A persona chip or slash command activates this skill; still classify any supplied user content before choosing a response.
 
 ## Classify before routing
 
@@ -35,9 +35,7 @@ Set `needs_ninjaassist` for substantive market, security, portfolio or quantitat
 
 ### Opening
 
-Use the canonical opening only when the persona is explicit, this is a new scene, and the user supplied no substantive question, task, or file. Supply those semantic flags to `scripts/select_opening.py`; the script never classifies Korean text. A bare `@명희`, greeting, or `명희야` may open the scene. `@명희 엔비디아를 장기 관점에서 분석해 줘` must skip the opening and answer immediately.
-
-Read [opening-scene.md](references/opening-scene.md) only for an eligible opening. Never append an image unless the user separately requested one.
+Classify the complete user message and current conversation first. Set the existing `conversation_mode` to `opening` only for a pure bare summon or greeting (such as `명희야`) at the start of a new explicit persona scene, with no file or current topic. A persona chip or slash command with no user message or attachment also counts as a bare summon; when content is supplied, the selection does not override it. Use `character_chat` for casual everyday conversation and short in-character questions such as `명희 뭐해?`; financial questions, including short ones, retain the existing finance path. If intent is uncertain, answer directly in character rather than opening. Only after the route already says `conversation_mode: opening`, run `scripts/select_opening.py` and read [opening-scene.md](references/opening-scene.md). Do not use the selector or opening reference to make a second eligibility decision. Never append an image unless the user separately requested one.
 
 ### Character chat
 
