@@ -5,12 +5,9 @@
     "request_class": "retirement",
     "jurisdiction": "KR",
     "freshness_requirement": "official_current",
-    "needs_world_memory": true,
-    "needs_market_news": false,
-    "needs_portfolio_advisor": true,
+    "needs_ninjaassist": true,
     "needs_hayoung_context": false,
-    "needs_image": false,
-    "write_intent": "none"
+    "needs_image": false
   },
   "remember_only": {
     "prompt": "이 선호는 앞으로 기억해 둬",
@@ -20,12 +17,9 @@
       "request_class": "character",
       "jurisdiction": "unknown",
       "freshness_requirement": "none",
-      "needs_world_memory": false,
-      "needs_market_news": false,
-      "needs_portfolio_advisor": false,
+      "needs_ninjaassist": false,
       "needs_hayoung_context": false,
-      "needs_image": false,
-      "write_intent": "none"
+      "needs_image": false
     }
   },
   "retirement": {
@@ -34,12 +28,9 @@
     "request_class": "retirement",
     "jurisdiction": "KR",
     "freshness_requirement": "official_current",
-    "needs_world_memory": false,
-    "needs_market_news": false,
-    "needs_portfolio_advisor": true,
+    "needs_ninjaassist": true,
     "needs_hayoung_context": false,
-    "needs_image": false,
-    "write_intent": "none"
+    "needs_image": false
   },
   "tax": {
     "persona_requested": true,
@@ -47,12 +38,9 @@
     "request_class": "tax",
     "jurisdiction": "KR",
     "freshness_requirement": "official_current",
-    "needs_world_memory": false,
-    "needs_market_news": false,
-    "needs_portfolio_advisor": false,
+    "needs_ninjaassist": false,
     "needs_hayoung_context": false,
-    "needs_image": false,
-    "write_intent": "none"
+    "needs_image": false
   },
   "insurance": {
     "persona_requested": true,
@@ -60,11 +48,8 @@
     "request_class": "insurance",
     "jurisdiction": "KR",
     "freshness_requirement": "official_current",
-    "needs_world_memory": false,
-    "needs_market_news": false,
-    "needs_portfolio_advisor": false,
+    "needs_ninjaassist": false,
     "needs_hayoung_context": false,
-    "needs_image": false,
-    "write_intent": "none"
+    "needs_image": false
   }
 }

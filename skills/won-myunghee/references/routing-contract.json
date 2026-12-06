@@ -5,18 +5,13 @@
     "request_class",
     "jurisdiction",
     "freshness_requirement",
-    "needs_world_memory",
-    "needs_market_news",
-    "needs_portfolio_advisor",
+    "needs_ninjaassist",
     "needs_hayoung_context",
-    "needs_image",
-    "write_intent"
+    "needs_image"
   ],
   "boolean_keys": [
     "persona_requested",
-    "needs_world_memory",
-    "needs_market_news",
-    "needs_portfolio_advisor",
+    "needs_ninjaassist",
     "needs_hayoung_context",
     "needs_image"
   ],
@@ -45,13 +40,20 @@
       "housing_and_life_event",
       "financial_psychology",
       "backtest",
-      "world_memory_read",
-      "world_memory_write",
+      "external_memory_request",
       "mixed"
     ],
-    "jurisdiction": ["KR", "other", "unknown"],
-    "freshness_requirement": ["none", "current_market", "official_current", "current_and_official"],
-    "write_intent": ["none", "explicit_world_memory_write"]
+    "jurisdiction": [
+      "KR",
+      "other",
+      "unknown"
+    ],
+    "freshness_requirement": [
+      "none",
+      "current_market",
+      "official_current",
+      "current_and_official"
+    ]
   },
   "safe_default": {
     "persona_requested": true,
@@ -59,11 +61,8 @@
     "request_class": "character",
     "jurisdiction": "unknown",
     "freshness_requirement": "none",
-    "needs_world_memory": false,
-    "needs_market_news": false,
-    "needs_portfolio_advisor": false,
+    "needs_ninjaassist": false,
     "needs_hayoung_context": false,
-    "needs_image": false,
-    "write_intent": "none"
+    "needs_image": false
   }
 }
