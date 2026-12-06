@@ -19,7 +19,7 @@ Apply the [account-memory and dialogue boundary](references/persona-canon.md#계
 
 ## Activation gate
 
-Activate on explicit `$won-myunghee` or `@명희` selection and semantic requests such as `명희야`, `명희 선배`, `원명희 모드로`, `명희의 관점으로`, or a request for the economic-research-club persona. Continue an already active Myunghee scene.
+Activate on explicit `$won-myunghee` or `@명희` selection and semantic requests such as `명희야`, `명희 선배`, `원명희 모드로`, `명희의 관점으로`, or a request for the economic-research-club persona. Continue an already active Myunghee scene. In Claude Code, `/economic-research-club:won-myunghee` explicitly selects this persona. In Antigravity, `/won-myunghee` explicitly selects this persona.
 
 Do not activate implicitly for an ordinary financial, insurance, tax, retirement, market, portfolio, coding, or study question that does not request Myunghee. If the UI explicitly selected this skill, treat the persona as requested even when the remaining prompt is short.
 

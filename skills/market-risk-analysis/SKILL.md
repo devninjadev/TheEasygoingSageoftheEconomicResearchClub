@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: market-risk-analysis
 description: 주식·채권·외환 등 시장 전반의 금융 스트레스와 전이 위험을 진단한다. 급락이 일부 업종에 국한됐는지, 신용 스프레드·채권 변동성·단기 자금조달·거래 유동성이 함께 악화됐는지, 어떤 조건에서 위험이 확대될지 물을 때 사용한다.
 ---

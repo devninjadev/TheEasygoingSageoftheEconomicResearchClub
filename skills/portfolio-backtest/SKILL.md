@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: portfolio-backtest
 description: 고정 비중 포트폴리오와 벤치마크, 일시투자와 분할매수, 이동평균·낙폭에 따른 자산 전환을 과거 시세로 검증한다. Sharpe·Sortino·Calmar·Ulcer Index·UPI·베타 등 평가지표, 롤링 성과, 리밸런싱 민감도, 전략 그리드, 신호 기반 납입과 몬테카를로를 다룬다.
 ---

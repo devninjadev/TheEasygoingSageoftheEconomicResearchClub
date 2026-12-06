@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: etf-analysis
 description: 미국·한국 상장 ETF의 보수, 성과, 보유종목, 지수와 투자 노출을 분석한다. 보글식 장기 투자, 레버리지·인버스·인컴·채권 등 상품 구조, ETP·ETN의 차이와 상장지·계좌별 비교에도 사용한다.
 ---

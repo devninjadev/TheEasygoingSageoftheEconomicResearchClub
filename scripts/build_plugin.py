@@ -36,9 +36,27 @@ def main():
         assert path.is_file(), relative
         if path.name == "openai.yaml":
             assert "allow_implicit_invocation: false" in path.read_text(), relative
+        elif path.name == "SKILL.md":
+            raw = path.read_bytes()
+            header = b"---\ndisable-model-invocation: true\n"
+            assert raw.startswith(header), relative
+            upstream_bytes = b"---\n" + raw[len(header):]
+            assert hashlib.sha256(upstream_bytes).hexdigest() == expected, relative
         else:
             assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, relative
-    paths = [ROOT / ".app.json", ROOT / "BUNDLED-SOURCES.json", ROOT / "plugin.json", ROOT / ".codex-plugin/plugin.json", ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "scripts/build_plugin.py"]
+    native = json.loads((ROOT / ".claude-plugin/plugin.json").read_text())
+    marketplace = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
+    antigravity = json.loads((ROOT / ".antigravity-plugin/plugin.json").read_text())
+    assert native["name"] == antigravity["name"] == marketplace["plugins"][0]["name"]
+    assert native["version"] == marketplace["plugins"][0]["version"]
+    assert antigravity["version"] == manifest["version"]
+    assert antigravity["logo"] and len(antigravity["suggestedPrompts"]) <= 3
+    assert marketplace["description"] == manifest["description"]
+    assert native["version"] == manifest["version"]
+    assert marketplace["plugins"][0]["source"] == "./"
+    assert marketplace["plugins"][0]["skills"] == native["skills"]
+    assert native["skills"] == [f"./skills/{skill.parent.name}"]
+    paths = [ROOT / ".app.json", ROOT / "BUNDLED-SOURCES.json", ROOT / "plugin.json", ROOT / ".codex-plugin/plugin.json", ROOT / ".claude-plugin/plugin.json", ROOT / ".claude-plugin/marketplace.json", ROOT / ".antigravity-plugin/plugin.json", ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "scripts/build_plugin.py"]
     for directory in ("assets", "skills"):
         for path in sorted((ROOT / directory).rglob("*")):
             assert not path.is_symlink(), path

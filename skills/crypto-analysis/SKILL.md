@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: crypto-analysis
 description: 비트코인·이더리움 등 암호자산, 알트코인, 스테이블코인과 DeFi의 현물·파생·온체인·토큰 구조를 분석한다. 가격·유동성, 펀딩·베이시스, 원화 프리미엄, 발행·언락과 희석, 프로토콜 수익, 준비자산·디페그를 물을 때 사용한다.
 ---

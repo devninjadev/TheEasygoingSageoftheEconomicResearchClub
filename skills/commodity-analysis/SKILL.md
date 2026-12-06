@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: commodity-analysis
 description: 석유·가스·전력, 산업금속·귀금속·광물, 곡물·소프트커머디티·축산·비료 등 상품의 가격·수급·재고·전망을 분석한다. 현물 베이시스, 선물곡선·롤 수익, 상품 충격의 가격 경로 또는 원자재 노출의 기초자산을 물을 때 사용한다.
 ---

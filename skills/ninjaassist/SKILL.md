@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ninjaassist
 description: NinjaAssist 금융 투자 플러그인의 진입점. 금융 가설 비교와 모델 설계, 거시경제 조사·전망, 금융 뉴스 검색, 시장 위험 진단, 산업·ETF·기업 분석, 버핏식 가치평가·투자 상담, 포트폴리오 설계·위험·헤지와 백테스트, 원자재·상품과 크립토 분석에 필요한 스킬을 선택하고 연결한다.
 ---

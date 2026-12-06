@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: company-analysis
 description: 한 회사나 지정한 경쟁사의 사업·재무·주식 가치를 분석한다. 기업 비교, 실적 발표 준비와 복기, 공시·주가 반응 해석, 투자 가설 점검, IR 질문 및 가정별 계산에 사용한다. 시장 전체의 뉴스 요약이나 포트폴리오 배분만 요청한 경우에는 사용하지 않는다.
 ---

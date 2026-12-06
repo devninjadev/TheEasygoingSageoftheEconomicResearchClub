@@ -1,5 +1,5 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "ninjaassist": {
     "version": "0.18.13",
     "repository": "https://github.com/devninjadev/NinjaAssist",
@@ -88,5 +88,20 @@
       "skills/portfolio-consulting/references/risk-review.md": "7fda05915ecd4329878853432d84963ab5dd2d8863181c81f0843f4b1e2ec9bc"
     },
     "local_adjustment": "Copied the complete skills tree. Helper agent metadata disables implicit invocation so each persona explicitly reads its local copy."
+  },
+  "native_hosts": {
+    "claude_code": {
+      "manifest": ".claude-plugin/plugin.json",
+      "marketplace": ".claude-plugin/marketplace.json",
+      "explicit_skills": [
+        "./skills/won-myunghee"
+      ]
+    },
+    "google_antigravity": {
+      "manifest": ".antigravity-plugin/plugin.json",
+      "id": "economic-research-club",
+      "verification": "Offline manifest/package validation only; host installation not tested."
+    },
+    "skill_frontmatter_adjustment": "Added disable-model-invocation: true to bundled helper skills for opt-in host invocation. Source NinjaAssist SKILL.md checksum validation removes this one added frontmatter field before comparison."
   }
 }

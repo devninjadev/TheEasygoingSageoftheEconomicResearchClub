@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: macro-analysis
 description: 상권·시군구·도시권부터 국가·다국가 경제권·세계까지 경기와 파급 경로를 조사한다. 거시경제 동향·전망 보고서, 전망 수정의 이유, 기관 전망과 전문가 설문 비교, 경제 충격의 지역별 영향을 물을 때 사용한다.
 ---

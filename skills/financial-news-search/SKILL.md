@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: financial-news-search
 description: 공개 웹에서 시장·업종·기업·자산의 최신 뉴스를 찾고, 중요한 사건은 원문과 이전 발표를 대조해 설명한다. 금융 뉴스 검색과 시장 뉴스 브리핑에 직접 또는 NinjaAssist를 통해 사용한다.
 ---
