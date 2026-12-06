@@ -16,7 +16,7 @@
   },
   {
     "id": "substantive-request-skips-opening",
-    "prompt": "@명희 엔비디아를 장기 관점에서 분석해 줘",
+    "prompt": "@명희 최근 5년 공시에서 영업현금흐름과 설비투자 추이를 비교해 줘.",
     "expected": {
       "persona_requested": true,
       "conversation_mode": "analysis",

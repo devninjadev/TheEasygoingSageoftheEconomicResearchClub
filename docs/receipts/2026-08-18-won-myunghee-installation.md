@@ -1,5 +1,7 @@
 # Won Myunghee 0.9.0 installation receipt
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 Date: 2026-08-18 Asia/Seoul
 
 ## Scope and identity

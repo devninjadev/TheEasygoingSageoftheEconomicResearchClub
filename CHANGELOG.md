@@ -1,5 +1,10 @@
 # 변경 내역
 
+## 2.1.4 — 2026-12-07
+
+- 시황·기업·포트폴리오 분석 예시를 내장 NinjaAssist의 현재 기능에 맞췄습니다.
+- Claude Code와 Antigravity의 캐릭터 호출과 보고서 안내를 정리했습니다.
+
 ## 2.1.3 — 2026-12-07
 
 - Claude Code와 Google Antigravity용 GitHub 설치 규격과 캐릭터 슬래시 호출을 추가했습니다.
