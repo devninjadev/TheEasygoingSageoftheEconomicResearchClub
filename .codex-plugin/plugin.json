@@ -16,7 +16,7 @@
   },
   "apps": "./.app.json",
   "name": "gpt-8aca8305c2694af3f8836e8b43ec7cec",
-  "version": "2.1.6",
+  "version": "2.1.7",
   "description": "라이트노벨 스타일의 경제 투자 에듀테인먼트",
   "author": {
     "name": "devninjadev"

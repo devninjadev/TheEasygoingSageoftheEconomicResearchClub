@@ -1,7 +1,7 @@
 {
-  "version": "2.1.6",
+  "version": "2.1.7",
   "ninjaassist": {
-    "version": "0.18.13",
+    "version": "0.18.17",
     "repository": "https://github.com/devninjadev/NinjaAssist",
     "original_skill_file_sha256": {
       "skills/buffett-value/SKILL.md": "6596ef5e306713b3c8158553d3d3318181bd74494077f8b786b10bf2cc1dc812",
@@ -56,10 +56,10 @@
       "skills/market-risk-analysis/references/cases.md": "f8937ef959347feda6983b574219fbf36bdf1f52fc44c2e3547bedacc08b1021",
       "skills/market-risk-analysis/references/methods.md": "e6b160447fff94296a33f88d6d925da443d8fa9a7ba61213059cb9b0389638f4",
       "skills/market-risk-analysis/references/sources.md": "1cca19746a0cbde13a92265ad70c8bca331f332c6a4984f93beefa6479e52183",
-      "skills/ninjaassist/SKILL.md": "8defd383dcf6576376869a19a4cfda3ac4cf25881e1477e999b99f54e4ebe5c8",
-      "skills/ninjaassist/references/analysis.md": "567791bd860a224eb4d76fdba25eead140d1c920bffaab9b60a4713a63f8fb1a",
+      "skills/ninjaassist/SKILL.md": "c154b65152e0ecd94d53385f7fa30a1574a9b1d20f2d5c5d33feb22e5b4a7f00",
+      "skills/ninjaassist/references/analysis.md": "a7fce8a4c3259ec9d4e3892290226edd045ea342185d5db2e54d009ca6a46e9e",
       "skills/ninjaassist/references/few-shot-reports.md": "7b8c09d5eaa0d25892c38a0810d3a2afaf0fbd359eb31eaa64ebdd8b355c2bf3",
-      "skills/ninjaassist/references/market-sentiment.md": "1cdf111734126164470714c16b3acf28f72460d66e58f0e7769a563f123da6fd",
+      "skills/ninjaassist/references/market-sentiment.md": "2bccfa9c9a90efa971567e93cf39380ce538722da7673651d938f1e04c29a208",
       "skills/ninjaassist/scripts/analysis_consent.py": "eaccd2b9a53a261d603010404ee4bdafab8ee3cb3a8cb3713355523c15ef7e00",
       "skills/ninjaassist/scripts/analysis_io.py": "689f46dc2819ea8f1418f43b5fe0ae94e79ea4b2cb95ef8df2d47ad34764d8f9",
       "skills/portfolio-backtest/SKILL.md": "dd0348f69c1ff4a7e3d7f87f0ef8f82b12be80eab65c4321df0de41de923049f",
@@ -87,7 +87,8 @@
       "skills/portfolio-consulting/references/risk-budgeting.md": "72f2dfa5c912597962fd4096450c0a48626431827971b4ea326cefdb27f7fde8",
       "skills/portfolio-consulting/references/risk-review.md": "7fda05915ecd4329878853432d84963ab5dd2d8863181c81f0843f4b1e2ec9bc"
     },
-    "local_adjustment": "Copied the complete skills tree. Helper agent metadata disables implicit invocation so each persona explicitly reads its local copy."
+    "local_adjustment": "Copied the complete skills tree. Helper agent metadata disables implicit invocation so each persona explicitly reads its local copy.",
+    "source_revision": "33c612d8f8e3b37ff534ffaa9e8e5b931c6ff7bb"
   },
   "native_hosts": {
     "claude_code": {
