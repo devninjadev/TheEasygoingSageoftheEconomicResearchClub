@@ -1,7 +1,7 @@
 {
-  "version": "2.1.9",
+  "version": "2.1.10",
   "ninjaassist": {
-    "version": "0.18.18",
+    "version": "0.18.19",
     "repository": "https://github.com/devninjadev/NinjaAssist",
     "original_skill_file_sha256": {
       "skills/buffett-value/SKILL.md": "6596ef5e306713b3c8158553d3d3318181bd74494077f8b786b10bf2cc1dc812",
@@ -57,7 +57,7 @@
       "skills/market-risk-analysis/references/methods.md": "e6b160447fff94296a33f88d6d925da443d8fa9a7ba61213059cb9b0389638f4",
       "skills/market-risk-analysis/references/sources.md": "1cca19746a0cbde13a92265ad70c8bca331f332c6a4984f93beefa6479e52183",
       "skills/ninjaassist/SKILL.md": "c154b65152e0ecd94d53385f7fa30a1574a9b1d20f2d5c5d33feb22e5b4a7f00",
-      "skills/ninjaassist/references/analysis.md": "a621d442b6f865100e9374e3cfae4a3cf43f99b042d29b8f2a1339378f2d10b6",
+      "skills/ninjaassist/references/analysis.md": "7d45cfc815902f3b0cd7d49424972c3feb7ddb159e4f71203600ac0c5ad779a6",
       "skills/ninjaassist/references/few-shot-reports.md": "7b8c09d5eaa0d25892c38a0810d3a2afaf0fbd359eb31eaa64ebdd8b355c2bf3",
       "skills/ninjaassist/references/market-sentiment.md": "2bccfa9c9a90efa971567e93cf39380ce538722da7673651d938f1e04c29a208",
       "skills/ninjaassist/scripts/analysis_consent.py": "eaccd2b9a53a261d603010404ee4bdafab8ee3cb3a8cb3713355523c15ef7e00",
@@ -88,7 +88,7 @@
       "skills/portfolio-consulting/references/risk-review.md": "7fda05915ecd4329878853432d84963ab5dd2d8863181c81f0843f4b1e2ec9bc"
     },
     "local_adjustment": "Copied the complete skills tree. Helper agent metadata disables implicit invocation so each persona explicitly reads its local copy.",
-    "source_revision": "33c612d8f8e3b37ff534ffaa9e8e5b931c6ff7bb"
+    "source_revision": "39193d6a98cb2ff98a64e2e8fab9f29489a6b0db"
   },
   "native_hosts": {
     "claude_code": {
