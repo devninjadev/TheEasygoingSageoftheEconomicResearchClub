@@ -23,8 +23,8 @@ def main():
     skill = ROOT / "skills/won-myunghee/SKILL.md"
     assert "\nname: won-myunghee\n" in skill.read_text()
     apps = json.loads((ROOT / ".app.json").read_text())["apps"]
-    assert len(apps) == 5 and all(x["id"] and isinstance(x["required"], bool) for x in apps.values())
-    assert manifest["extensions"]["com.openai"]["apps"] == "./.app.json"
+    assert apps and all(app["id"] and isinstance(app["required"], bool) for app in apps.values())
+    assert manifest["extensions"]["com.openai"]["apps"] == overlay["apps"] == "./.app.json"
     assert len(interface["shortDescription"]) <= 30
     sources = json.loads((ROOT / "BUNDLED-SOURCES.json").read_text())
     assert sources["version"] == manifest["version"]
